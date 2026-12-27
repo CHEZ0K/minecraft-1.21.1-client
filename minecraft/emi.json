@@ -1,0 +1,33 @@
+{
+  "favorites": [],
+  "lookup_history": [
+    "item:ae2:crafting_terminal",
+    "item:mekanism:robit",
+    "item:mekanism:formulaic_assemblicator",
+    "item:sophisticatedbackpacks:crafting_upgrade",
+    "item:toms_storage:crafting_terminal",
+    "item:minecraft:crafting_table",
+    "item:createbigcannons:gunpowder_pinch",
+    "item:minecraft:enchanted_book{\"minecraft:stored_enchantments\":{levels:{\"minecraft:thorns\":1}}}",
+    "item:mcwdoors:jungle_classic_door",
+    "item:bellsandwhistles:polished_calcite_pilot",
+    "item:mcwroofs:base_upper_steep_roof",
+    "item:mcwroofs:base_roof_block"
+  ],
+  "craft_history": [
+    "minecraft:crafting_table",
+    "minecraft:oak_planks",
+    "minecraft:chest",
+    "minecraft:spruce_planks",
+    "minecraft:wooden_pickaxe",
+    "minecraft:wooden_axe",
+    "biomesoplenty:pine_planks"
+  ],
+  "recipe_defaults": {
+    "added": [],
+    "tags": {},
+    "resolutions": {},
+    "disabled": []
+  },
+  "hidden_stacks": []
+}

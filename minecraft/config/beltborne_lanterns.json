@@ -1,0 +1,23 @@
+{
+  "debug": false,
+  "offsetX100": 2000,
+  "offsetY100": 2000,
+  "offsetZ100": 2000,
+  "pivotX100": 2000,
+  "pivotY100": 2000,
+  "pivotZ100": 2000,
+  "rotXDeg": 360,
+  "rotYDeg": 360,
+  "rotZDeg": 360,
+  "scale100": 1000,
+  "extraLampLight": [
+    {
+      "id": "minecraft:lantern",
+      "luminance": 15
+    },
+    {
+      "id": "minecraft:soul_lantern",
+      "luminance": 10
+    }
+  ]
+}

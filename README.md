@@ -1,56 +1,67 @@
 # CHEZ0K — Minecraft 1.21.1 Client (NeoForge 21.1.230)
 
-Полная готовая сборка клиента **Minecraft 1.21.1 / NeoForge 21.1.230** (**649 модов**) со **всеми моими настройками**, раскладкой клавиш, графикой, активными ресурспаками, шейдерами, оружейными паками (`tacz`) и списком серверов.
+Полная готовая сборка клиента **Minecraft 1.21.1 / NeoForge 21.1.230** (**649 модов**) со **всеми настройками**, раскладкой клавиш, графикой, активными ресурспаками, шейдерами, оружейными паками (`tacz`) и списком серверов.
 
 ---
 
-## Быстрая установка (рекомендуется — Prism Launcher)
+## Адреса сервера
 
-1. Скачай **[Prism Launcher](https://prismlauncher.org/)** (Windows / Linux / macOS) и добавь свой аккаунт (Microsoft или оффлайн).
-2. Перейди в **[Releases](../../releases/latest)** и скачай **один файл**:
-   - `CHEZ0K-1.21.1-PrismInstance.zip`
-3. В Prism Launcher нажми **«Добавить сборку»** (`Add Instance`) → **«Импорт»** (`Import`) → выбери скачанный `CHEZ0K-1.21.1-PrismInstance.zip` → **ОК**.
-4. Запусти сборку (Prism Launcher сам скачает **Minecraft 1.21.1**, **NeoForge 21.1.230** и нужную **Java 21**).
+| Способ подключения | Адрес |
+|---|---|
+| **Внешний (Playit.gg)** | `starboard-policies.tun.ply.gg` |
+| **Локальная сеть (LAN)** | `192.168.1.104` |
+| **ZeroTier** | `172.28.86.163:25565` |
+| **Voice Chat (UDP)** | `jensen-everywhere.tun.ply.gg:3203` *(подключается автоматически)* |
 
-> **Примечание:** первый запуск может занять ~2–4 минуты, так как в сборке 649 модов и ресурспаки.
+> На сервере включён **`online-mode=false`** — пиратские/оффлайн-аккаунты работают без ограничений.  
+> Старый адрес `except-maui.gl.joinmc.link` в `servers.dat` **неактивен** — подключайтесь к **`starboard-policies.tun.ply.gg`**.
 
 ---
 
-## Установка в 1 клик (скрипты)
+## Установка для пиратки (оффлайн-аккаунт)
 
-- **Windows:** скачай и запусти [`install.bat`](./install.bat) — скрипт сам скачает последний архив из Releases и распакует в `%APPDATA%\PrismLauncher\instances\CHEZ0K-1.21.1` (или рядом в папку `CHEZ0K-1.21.1`).
+Официальный Prism Launcher не даёт создать оффлайн-аккаунт без хотя бы одного входа через Microsoft.
+
+### Вариант 1 — Самый удобный (PollyMC / ElyPrismLauncher / Prism Launcher-Cracked)
+Полный аналог Prism Launcher с поддержкой оффлайн-аккаунтов (и Ely.by) и импорта `.zip`:
+1. Скачай сборку лаунчера с поддержкой оффлайн-режима и создай оффлайн-профиль.
+2. Перейди в **[Releases](../../releases/latest)** и скачай **`CHEZ0K-1.21.1-PrismInstance.zip`**.
+3. Нажми **Add Instance (Добавить сборку) → Import (Импорт)** → выбери архив → **ОК**.
+4. Запусти (Minecraft `1.21.1`, NeoForge `21.1.230` и Java `21` подтянутся сами).
+
+### Вариант 2 — Legacy Launcher / TLauncher / SKLauncher
+1. Создай версию **Minecraft `1.21.1`** + **NeoForge `21.1.230`** (Java `21`, **4–8 ГБ ОЗУ**).
+2. Скачай **`CHEZ0K-1.21.1-PrismInstance.zip`** из **[Releases](../../releases/latest)**.
+3. Скопируй всё содержимое папки **`minecraft/`** из архива в папку игры с заменой.
+
+### Вариант 3 — Для лицензии (официальный Prism Launcher) или скрипты
+- **Windows:** запусти [`install.bat`](./install.bat)
 - **Linux:**
   ```bash
   curl -fsSL https://raw.githubusercontent.com/CHEZ0K/minecraft-1.21.1-client/main/install.sh | bash
   ```
 
----
-
-## Ручная установка (другой лаунчер: Modrinth / Legacy / TLauncher / etc.)
-
-1. Создай профиль **Minecraft 1.21.1** с загрузчиком **NeoForge 21.1.230** и **Java 21**.
-2. Выдели **6–8 ГБ ОЗУ** (в `instance.cfg` стоит `4096–8144 МБ`).
-3. Скачай `CHEZ0K-1.21.1-PrismInstance.zip` из **[Releases](../../releases/latest)** и скопируй содержимое папки `minecraft/` в папку твоего инстанса с заменой.
+> **Примечание:** первый запуск может занять ~2–4 минуты из-за 649 модов и ресурспаков.
 
 ---
 
 ## Что сохранено в сборке
 
-- `mods/` — все **649 `.jar`** модов (точный список и SHA-256 лежат в [`mods-list.txt`](./mods-list.txt) и [`mods-sha256.txt`](./mods-sha256.txt))
+- `mods/` — все **649 `.jar`** модов (список и SHA-256 в [`mods-list.txt`](./mods-list.txt) и [`mods-sha256.txt`](./mods-sha256.txt))
 - `config/` — полные настройки всех модов
 - `options.txt` — все бинды, графика, звук, язык и порядок ресурспаков
-- `servers.dat` — сохранённые адреса серверов (включая `starboard-policies.tun.ply.gg` и `192.168.1.104`)
+- `servers.dat` — сохранённые адреса серверов
 - `resourcepacks/`, `shaderpacks/`, `tacz/`, `datapacks/`, `kubejs/`, `global_packs/`, `emi.json`
-- `mmc-pack.json` и портативный `instance.cfg` (с флагами G1GC и ОЗУ)
+- `mmc-pack.json` и портативный `instance.cfg` (G1GC, 4–8 ГБ ОЗУ)
 
-## Что НЕ включено (чистота и безопасность)
+## Что НЕ включено
 
-- Локальные сохранения (`saves/`), скриншоты, реплеи, логи, краш-репорты
-- Временные кэши (`mcef-libraries`, `mcef-cache`, `.connector`, `Distant_Horizons_server_data`, `spark` профили)
-- Токены, аккаунты и приватные пути (каждый игрок заходит под своим аккаунтом)
+- Сохранения (`saves/`), скриншоты, реплеи, логи, краш-репорты
+- Временные кэши (`mcef-libraries`, `mcef-cache`, `.connector`, `Distant_Horizons_server_data`, `spark`-профили)
+- Токены, аккаунты и приватные пути
 
-## Системные требования
+## Требования
 
 - **Java:** 21 (64-bit)
 - **ОЗУ:** минимум 8 ГБ на ПК (выделено 4–8 ГБ под игру)
-- **Проверка целостности архива:** `SHA256SUMS.txt` в последнем релизе
+- **Проверка архива:** `SHA256SUMS.txt` в последнем релизе
